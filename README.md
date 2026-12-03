@@ -25,3 +25,7 @@ navigation; authority travels in grants, and a project that keeps spec and
 code in one repository is reviewed identically.
 
 Topic: `xf-project-opencrm`.
+
+## License
+
+This repository is licensed under the [GNU Affero General Public License v3.0](LICENSE). It is the destination for the planned [Frappe CRM](https://github.com/frappe/crm) downstream fork. The fork retains its upstream license and notices.
